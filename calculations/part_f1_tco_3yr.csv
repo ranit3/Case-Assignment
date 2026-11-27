@@ -1,0 +1,11 @@
+line_item,onprem_1gpu_inr,onprem_2gpu_inr,cloud_hypothetical_inr
+Workstation (sunk),1480000,1480000,0
+Second RTX 6000 GPU,0,890000,0
+UPS & Split AC (Capex),210000,210000,0
+UPS & AC Upkeep (36 mos),234000,234000,0
+Electricity (3 yrs @ 9.80/kWh),181354,226424,0
+Hardware Replacement Reserve,150000,225000,0
+Cloud Token API (3 yrs),0,0,10688476
+Infra-Only 3-Yr TCO,2255354,3265424,10688476
+Engineering Team (Lead 36m + Jr 32m),6260000,6260000,6260000
+Full 3-Yr TCO (Infra + Eng),8515354,9525424,16948476

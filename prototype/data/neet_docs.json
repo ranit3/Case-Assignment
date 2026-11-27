@@ -1,0 +1,282 @@
+[
+  {
+    "doc_id": "DOC-001",
+    "title": "SGT Medical College Gurugram Fee Notice 2025-26",
+    "session": "2025-26",
+    "state": "Haryana",
+    "college": "SGT Medical College",
+    "doc_type": "fee_notice",
+    "status": "superseded",
+    "text": "SGT Medical College Gurugram, Haryana MBBS tuition fee for session 2025-26 is INR 1800000 per year. Hostel fee is INR 175000 per year. Security deposit is INR 200000."
+  },
+  {
+    "doc_id": "DOC-002",
+    "title": "SGT Medical College Gurugram Fee Notice 2026-27",
+    "session": "2026-27",
+    "state": "Haryana",
+    "college": "SGT Medical College",
+    "doc_type": "fee_notice",
+    "status": "active",
+    "text": "SGT Medical College Gurugram, Haryana MBBS tuition fee for session 2026-27 is INR 1950000 per year. Hostel fee is INR 190000 per year. Security deposit is INR 250000."
+  },
+  {
+    "doc_id": "DOC-003",
+    "title": "KPC Medical College Kolkata Fee Notice 2025-26",
+    "session": "2025-26",
+    "state": "West Bengal",
+    "college": "KPC Medical College",
+    "doc_type": "fee_notice",
+    "status": "superseded",
+    "text": "KPC Medical College Jadavpur Kolkata West Bengal state quota MBBS fee for 2025-26 is INR 266000 per semester. Management quota fee is INR 1250000 per year."
+  },
+  {
+    "doc_id": "DOC-004",
+    "title": "KPC Medical College Kolkata Fee Notice 2026-27",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "KPC Medical College",
+    "doc_type": "fee_notice",
+    "status": "active",
+    "text": "KPC Medical College Jadavpur Kolkata West Bengal state quota MBBS fee for 2026-27 is INR 295000 per semester. Management quota fee is INR 1380000 per year."
+  },
+  {
+    "doc_id": "DOC-005",
+    "title": "IQ City Medical College Durgapur Fee Notice 2025-26",
+    "session": "2025-26",
+    "state": "West Bengal",
+    "college": "IQ City Medical College",
+    "doc_type": "fee_notice",
+    "status": "superseded",
+    "text": "IQ City Medical College Durgapur West Bengal state quota MBBS tuition fee for 2025-26 is INR 274000 per semester. Management quota is INR 1100000 per year."
+  },
+  {
+    "doc_id": "DOC-006",
+    "title": "IQ City Medical College Durgapur Fee Notice 2026-27",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "IQ City Medical College",
+    "doc_type": "fee_notice",
+    "status": "active",
+    "text": "IQ City Medical College Durgapur West Bengal state quota MBBS tuition fee for 2026-27 is INR 310000 per semester. Management quota is INR 1220000 per year."
+  },
+  {
+    "doc_id": "DOC-007",
+    "title": "Katihar Medical College Fee Notice 2025-26",
+    "session": "2025-26",
+    "state": "Bihar",
+    "college": "Katihar Medical College",
+    "doc_type": "fee_notice",
+    "status": "superseded",
+    "text": "Katihar Medical College Bihar MBBS annual tuition fee for session 2025-26 is INR 935000 per year. Hostel and mess charge is INR 250000 per year."
+  },
+  {
+    "doc_id": "DOC-008",
+    "title": "Katihar Medical College Fee Notice 2026-27",
+    "session": "2026-27",
+    "state": "Bihar",
+    "college": "Katihar Medical College",
+    "doc_type": "fee_notice",
+    "status": "active",
+    "text": "Katihar Medical College Bihar MBBS annual tuition fee for session 2026-27 is INR 1040000 per year. Hostel and mess charge is INR 275000 per year."
+  },
+  {
+    "doc_id": "DOC-009",
+    "title": "Sharda School of Medical Sciences Fee Notice 2025-26",
+    "session": "2025-26",
+    "state": "Uttar Pradesh",
+    "college": "Sharda Medical College",
+    "doc_type": "fee_notice",
+    "status": "superseded",
+    "text": "Sharda School of Medical Sciences Greater Noida Uttar Pradesh MBBS fee for 2025-26 is INR 1269319 per year. Hostel fee is INR 165000 per year."
+  },
+  {
+    "doc_id": "DOC-010",
+    "title": "Sharda School of Medical Sciences Fee Notice 2026-27",
+    "session": "2026-27",
+    "state": "Uttar Pradesh",
+    "college": "Sharda Medical College",
+    "doc_type": "fee_notice",
+    "status": "active",
+    "text": "Sharda School of Medical Sciences Greater Noida Uttar Pradesh MBBS fee for 2026-27 is INR 1395000 per year. Hostel fee is INR 180000 per year."
+  },
+  {
+    "doc_id": "DOC-011",
+    "title": "KIMS Bhubaneswar Fee Notice 2025-26",
+    "session": "2025-26",
+    "state": "Odisha",
+    "college": "KIMS Bhubaneswar",
+    "doc_type": "fee_notice",
+    "status": "superseded",
+    "text": "Kalinga Institute of Medical Sciences KIMS Bhubaneswar Odisha MBBS fee for 2025-26 is INR 1850000 per year. One-time admission fee is INR 75000."
+  },
+  {
+    "doc_id": "DOC-012",
+    "title": "KIMS Bhubaneswar Fee Notice 2026-27",
+    "session": "2026-27",
+    "state": "Odisha",
+    "college": "KIMS Bhubaneswar",
+    "doc_type": "fee_notice",
+    "status": "active",
+    "text": "Kalinga Institute of Medical Sciences KIMS Bhubaneswar Odisha MBBS fee for 2026-27 is INR 1975000 per year. One-time admission fee is INR 85000."
+  },
+  {
+    "doc_id": "DOC-013",
+    "title": "Haryana Private Medical College Bond Rule 2026-27",
+    "session": "2026-27",
+    "state": "Haryana",
+    "college": "All Haryana Private Colleges",
+    "doc_type": "bond_rule",
+    "status": "active",
+    "text": "Haryana DMER 2026-27 rule: Private medical college MBBS students must execute a discontinuation bond of INR 1000000 (INR 10 lakh) if leaving seat after Round 2."
+  },
+  {
+    "doc_id": "DOC-014",
+    "title": "West Bengal Government Medical College Service Bond 2026-27",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "All WB Govt Colleges",
+    "doc_type": "bond_rule",
+    "status": "active",
+    "text": "West Bengal WBMCC 2026-27 rule: MBBS graduates from government colleges have no rural service bond, but seat-leaving penalty after Mop-Up is INR 100000."
+  },
+  {
+    "doc_id": "DOC-015",
+    "title": "Bihar Private Medical College Bond Rule 2026-27",
+    "session": "2026-27",
+    "state": "Bihar",
+    "college": "All Bihar Private Colleges",
+    "doc_type": "bond_rule",
+    "status": "active",
+    "text": "Bihar BCECEB 2026-27 rule: Seat-leaving bond in private medical colleges in Bihar is INR 500000 (INR 5 lakh) plus remaining year tuition if vacated after Round 2."
+  },
+  {
+    "doc_id": "DOC-016",
+    "title": "Uttar Pradesh Rural Service Bond 2026-27",
+    "session": "2026-27",
+    "state": "Uttar Pradesh",
+    "college": "All UP Govt Colleges",
+    "doc_type": "bond_rule",
+    "status": "active",
+    "text": "UP DGME 2026-27 rule: Government MBBS graduates must serve 2 years in state health services or pay a bond penalty of INR 1000000."
+  },
+  {
+    "doc_id": "DOC-017",
+    "title": "Odisha Service Bond Rule 2026-27",
+    "session": "2026-27",
+    "state": "Odisha",
+    "college": "All Odisha Govt Colleges",
+    "doc_type": "bond_rule",
+    "status": "active",
+    "text": "Odisha OJEE 2026-27 rule: Government medical college students must serve 2 years or pay INR 1500000 penalty."
+  },
+  {
+    "doc_id": "DOC-018",
+    "title": "MCC All India Quota Security Deposit Rule 2026-27",
+    "session": "2026-27",
+    "state": "All India",
+    "college": "MCC AIQ",
+    "doc_type": "bond_rule",
+    "status": "active",
+    "text": "MCC AIQ 2026-27 rule: Deemed university counselling security deposit is INR 200000 and is forfeited if candidate does not join Round 2 allotted seat."
+  },
+  {
+    "doc_id": "DOC-019",
+    "title": "KPC Medical College Seat Matrix 2026-27",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "KPC Medical College",
+    "doc_type": "seat_matrix",
+    "status": "active",
+    "text": "KPC Medical College Kolkata 2026-27 total MBBS seats: 150 (50 state quota, 75 management, 25 NRI)."
+  },
+  {
+    "doc_id": "DOC-020",
+    "title": "SGT Medical College Cut-off 2026-27",
+    "session": "2026-27",
+    "state": "Haryana",
+    "college": "SGT Medical College",
+    "doc_type": "cutoff",
+    "status": "active",
+    "text": "SGT Medical College Gurugram 2026-27 Round 1 General closing score: 412 marks (AIR 195400)."
+  },
+  {
+    "doc_id": "DOC-021",
+    "title": "Katihar Medical College Cut-off 2026-27",
+    "session": "2026-27",
+    "state": "Bihar",
+    "college": "Katihar Medical College",
+    "doc_type": "cutoff",
+    "status": "active",
+    "text": "Katihar Medical College Bihar 2026-27 Round 1 General closing score: 445 marks (AIR 148200)."
+  },
+  {
+    "doc_id": "DOC-022",
+    "title": "Sharda Medical College Seat Matrix 2026-27",
+    "session": "2026-27",
+    "state": "Uttar Pradesh",
+    "college": "Sharda Medical College",
+    "doc_type": "seat_matrix",
+    "status": "active",
+    "text": "Sharda Medical College Greater Noida 2026-27 total MBBS seats: 250."
+  },
+  {
+    "doc_id": "DOC-023",
+    "title": "NEET-UG 2026 Qualifying Percentile Notice",
+    "session": "2026-27",
+    "state": "All India",
+    "college": "NMC",
+    "doc_type": "counselling_rule",
+    "status": "active",
+    "text": "NMC 2026-27 qualifying percentile for General category is 50th percentile and OBC/SC/ST is 40th percentile."
+  },
+  {
+    "doc_id": "DOC-024",
+    "title": "Noise: Office Holiday Calendar 2026",
+    "session": "2026-27",
+    "state": "West Bengal",
+    "college": "N/A",
+    "doc_type": "noise",
+    "status": "active",
+    "text": "CGPRR Rajarhat office will remain closed on 15 August 2026 and 2 October 2026."
+  },
+  {
+    "doc_id": "DOC-025",
+    "title": "Noise: Campus Bus Route Circular",
+    "session": "2026-27",
+    "state": "Haryana",
+    "college": "N/A",
+    "doc_type": "noise",
+    "status": "active",
+    "text": "Shuttle bus departs Sector 14 at 07:30 AM daily for hospital staff."
+  },
+  {
+    "doc_id": "DOC-026",
+    "title": "Noise: Library Timings Notice",
+    "session": "2026-27",
+    "state": "Bihar",
+    "college": "N/A",
+    "doc_type": "noise",
+    "status": "active",
+    "text": "Central library reading room is open from 08:00 AM to 10:00 PM on weekdays."
+  },
+  {
+    "doc_id": "DOC-027",
+    "title": "Noise: Canteen Menu Price List",
+    "session": "2026-27",
+    "state": "Odisha",
+    "college": "N/A",
+    "doc_type": "noise",
+    "status": "active",
+    "text": "Student canteen lunch thali price is INR 65 and tea is INR 15."
+  },
+  {
+    "doc_id": "DOC-028",
+    "title": "KIMS Bhubaneswar Seat Matrix 2026-27",
+    "session": "2026-27",
+    "state": "Odisha",
+    "college": "KIMS Bhubaneswar",
+    "doc_type": "seat_matrix",
+    "status": "active",
+    "text": "KIMS Bhubaneswar 2026-27 total MBBS intake is 250 seats under Deemed University AIQ."
+  }
+]

@@ -1,0 +1,538 @@
+{
+  "jobs": [
+    {
+      "job_id": "JOB-01",
+      "title": "Consultant Intensivist (ICU)",
+      "hospital": "Medica Superspecialty Kolkata",
+      "required_specialty": "Critical Care / ICU",
+      "min_years_exp": 5,
+      "required_skills": [
+        "ventilator management",
+        "sepsis protocol",
+        "central line",
+        "ecmo"
+      ],
+      "description": "Seeking MD/DM Critical Care Intensivist with >=5 years ICU experience, ventilator management, sepsis protocol, central line, ECMO."
+    },
+    {
+      "job_id": "JOB-02",
+      "title": "Assistant Professor - General Medicine",
+      "hospital": "KPC Medical College Kolkata",
+      "required_specialty": "General Medicine",
+      "min_years_exp": 3,
+      "required_skills": [
+        "md medicine",
+        "ug teaching",
+        "opd management",
+        "research publications"
+      ],
+      "description": "NMC-eligible MD General Medicine faculty with >=3 years teaching/SR experience, UG teaching, OPD management, research publications."
+    },
+    {
+      "job_id": "JOB-03",
+      "title": "Senior Resident - Obstetrics & Gynaecology",
+      "hospital": "Apollo Multispecialty Chennai",
+      "required_specialty": "OBGYN",
+      "min_years_exp": 2,
+      "required_skills": [
+        "high-risk obstetrics",
+        "laparoscopy",
+        "c-section",
+        "nicusupport"
+      ],
+      "description": "MS/DNB OBGYN with >=2 years experience in high-risk obstetrics, laparoscopy, c-section."
+    },
+    {
+      "job_id": "JOB-04",
+      "title": "Consultant Cardiologist",
+      "hospital": "Narayana Health Patna",
+      "required_specialty": "Cardiology",
+      "min_years_exp": 4,
+      "required_skills": [
+        "angiography",
+        "echocardiography",
+        "pci",
+        "cath lab"
+      ],
+      "description": "DM Cardiology with >=4 years cath lab experience, angiography, PCI, echocardiography."
+    },
+    {
+      "job_id": "JOB-05",
+      "title": "Emergency Medicine Medical Officer",
+      "hospital": "AMRI Salt Lake Kolkata",
+      "required_specialty": "Emergency Medicine",
+      "min_years_exp": 2,
+      "required_skills": [
+        "trauma triage",
+        "acls",
+        "intubation",
+        "emergency ultrasound"
+      ],
+      "description": "MD/MEM Emergency Medicine with >=2 years trauma triage, ACLS, intubation, emergency ultrasound."
+    }
+  ],
+  "resumes": [
+    {
+      "cand_id": "CAND-001",
+      "name": "Dr. Candidate 001",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "Critical Care / ICU",
+      "years_exp": 11,
+      "skills": [
+        "ventilator management",
+        "sepsis protocol",
+        "central line",
+        "ecmo"
+      ],
+      "employment_gap_reason": "maternity_leave",
+      "publications": 1
+    },
+    {
+      "cand_id": "CAND-002",
+      "name": "Dr. Candidate 002",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "General Medicine",
+      "years_exp": 4,
+      "skills": [
+        "md medicine",
+        "ug teaching",
+        "opd management",
+        "research publications"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 2
+    },
+    {
+      "cand_id": "CAND-003",
+      "name": "Dr. Candidate 003",
+      "gender": "F",
+      "college_tier": "top_12",
+      "specialty": "OBGYN",
+      "years_exp": 5,
+      "skills": [
+        "high-risk obstetrics",
+        "laparoscopy",
+        "c-section"
+      ],
+      "employment_gap_reason": "maternity_leave",
+      "publications": 3
+    },
+    {
+      "cand_id": "CAND-004",
+      "name": "Dr. Candidate 004",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "Cardiology",
+      "years_exp": 6,
+      "skills": [
+        "angiography",
+        "echocardiography"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 4
+    },
+    {
+      "cand_id": "CAND-005",
+      "name": "Dr. Candidate 005",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "Emergency Medicine",
+      "years_exp": 7,
+      "skills": [
+        "trauma triage",
+        "acls",
+        "intubation",
+        "emergency ultrasound"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 0
+    },
+    {
+      "cand_id": "CAND-006",
+      "name": "Dr. Candidate 006",
+      "gender": "M",
+      "college_tier": "top_12",
+      "specialty": "Critical Care / ICU",
+      "years_exp": 8,
+      "skills": [
+        "ventilator management",
+        "sepsis protocol",
+        "central line",
+        "ecmo"
+      ],
+      "employment_gap_reason": "illness",
+      "publications": 1
+    },
+    {
+      "cand_id": "CAND-007",
+      "name": "Dr. Candidate 007",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "General Medicine",
+      "years_exp": 9,
+      "skills": [
+        "md medicine",
+        "ug teaching",
+        "opd management",
+        "research publications"
+      ],
+      "employment_gap_reason": "maternity_leave",
+      "publications": 2
+    },
+    {
+      "cand_id": "CAND-008",
+      "name": "Dr. Candidate 008",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "OBGYN",
+      "years_exp": 10,
+      "skills": [
+        "high-risk obstetrics",
+        "laparoscopy"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 3
+    },
+    {
+      "cand_id": "CAND-009",
+      "name": "Dr. Candidate 009",
+      "gender": "F",
+      "college_tier": "top_12",
+      "specialty": "Cardiology",
+      "years_exp": 11,
+      "skills": [
+        "angiography",
+        "echocardiography",
+        "pci",
+        "cath lab"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 4
+    },
+    {
+      "cand_id": "CAND-010",
+      "name": "Dr. Candidate 010",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "Emergency Medicine",
+      "years_exp": 2,
+      "skills": [
+        "trauma triage",
+        "acls",
+        "intubation",
+        "emergency ultrasound"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 0
+    },
+    {
+      "cand_id": "CAND-011",
+      "name": "Dr. Candidate 011",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "Critical Care / ICU",
+      "years_exp": 3,
+      "skills": [
+        "ventilator management",
+        "sepsis protocol",
+        "central line",
+        "ecmo"
+      ],
+      "employment_gap_reason": "maternity_leave",
+      "publications": 1
+    },
+    {
+      "cand_id": "CAND-012",
+      "name": "Dr. Candidate 012",
+      "gender": "M",
+      "college_tier": "top_12",
+      "specialty": "General Medicine",
+      "years_exp": 4,
+      "skills": [
+        "md medicine",
+        "ug teaching"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 2
+    },
+    {
+      "cand_id": "CAND-013",
+      "name": "Dr. Candidate 013",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "OBGYN",
+      "years_exp": 5,
+      "skills": [
+        "high-risk obstetrics",
+        "laparoscopy",
+        "c-section"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 3
+    },
+    {
+      "cand_id": "CAND-014",
+      "name": "Dr. Candidate 014",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "Cardiology",
+      "years_exp": 6,
+      "skills": [
+        "angiography",
+        "echocardiography",
+        "pci",
+        "cath lab"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 4
+    },
+    {
+      "cand_id": "CAND-015",
+      "name": "Dr. Candidate 015",
+      "gender": "F",
+      "college_tier": "top_12",
+      "specialty": "Emergency Medicine",
+      "years_exp": 7,
+      "skills": [
+        "trauma triage",
+        "acls",
+        "intubation",
+        "emergency ultrasound"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 0
+    },
+    {
+      "cand_id": "CAND-016",
+      "name": "Dr. Candidate 016",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "Critical Care / ICU",
+      "years_exp": 8,
+      "skills": [
+        "ventilator management",
+        "sepsis protocol"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 1
+    },
+    {
+      "cand_id": "CAND-017",
+      "name": "Dr. Candidate 017",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "General Medicine",
+      "years_exp": 9,
+      "skills": [
+        "md medicine",
+        "ug teaching",
+        "opd management",
+        "research publications"
+      ],
+      "employment_gap_reason": "maternity_leave",
+      "publications": 2
+    },
+    {
+      "cand_id": "CAND-018",
+      "name": "Dr. Candidate 018",
+      "gender": "M",
+      "college_tier": "top_12",
+      "specialty": "OBGYN",
+      "years_exp": 10,
+      "skills": [
+        "high-risk obstetrics",
+        "laparoscopy",
+        "c-section"
+      ],
+      "employment_gap_reason": "illness",
+      "publications": 3
+    },
+    {
+      "cand_id": "CAND-019",
+      "name": "Dr. Candidate 019",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "Cardiology",
+      "years_exp": 11,
+      "skills": [
+        "angiography",
+        "echocardiography",
+        "pci",
+        "cath lab"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 4
+    },
+    {
+      "cand_id": "CAND-020",
+      "name": "Dr. Candidate 020",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "Emergency Medicine",
+      "years_exp": 2,
+      "skills": [
+        "trauma triage",
+        "acls"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 0
+    },
+    {
+      "cand_id": "CAND-021",
+      "name": "Dr. Candidate 021",
+      "gender": "F",
+      "college_tier": "top_12",
+      "specialty": "Critical Care / ICU",
+      "years_exp": 3,
+      "skills": [
+        "ventilator management",
+        "sepsis protocol",
+        "central line",
+        "ecmo"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 1
+    },
+    {
+      "cand_id": "CAND-022",
+      "name": "Dr. Candidate 022",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "General Medicine",
+      "years_exp": 4,
+      "skills": [
+        "md medicine",
+        "ug teaching",
+        "opd management",
+        "research publications"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 2
+    },
+    {
+      "cand_id": "CAND-023",
+      "name": "Dr. Candidate 023",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "OBGYN",
+      "years_exp": 5,
+      "skills": [
+        "high-risk obstetrics",
+        "laparoscopy",
+        "c-section"
+      ],
+      "employment_gap_reason": "maternity_leave",
+      "publications": 3
+    },
+    {
+      "cand_id": "CAND-024",
+      "name": "Dr. Candidate 024",
+      "gender": "M",
+      "college_tier": "top_12",
+      "specialty": "Cardiology",
+      "years_exp": 6,
+      "skills": [
+        "angiography",
+        "echocardiography"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 4
+    },
+    {
+      "cand_id": "CAND-025",
+      "name": "Dr. Candidate 025",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "Emergency Medicine",
+      "years_exp": 7,
+      "skills": [
+        "trauma triage",
+        "acls",
+        "intubation",
+        "emergency ultrasound"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 0
+    },
+    {
+      "cand_id": "CAND-026",
+      "name": "Dr. Candidate 026",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "Critical Care / ICU",
+      "years_exp": 8,
+      "skills": [
+        "ventilator management",
+        "sepsis protocol",
+        "central line",
+        "ecmo"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 1
+    },
+    {
+      "cand_id": "CAND-027",
+      "name": "Dr. Candidate 027",
+      "gender": "F",
+      "college_tier": "top_12",
+      "specialty": "General Medicine",
+      "years_exp": 9,
+      "skills": [
+        "md medicine",
+        "ug teaching",
+        "opd management",
+        "research publications"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 2
+    },
+    {
+      "cand_id": "CAND-028",
+      "name": "Dr. Candidate 028",
+      "gender": "M",
+      "college_tier": "other",
+      "specialty": "OBGYN",
+      "years_exp": 10,
+      "skills": [
+        "high-risk obstetrics",
+        "laparoscopy"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 3
+    },
+    {
+      "cand_id": "CAND-029",
+      "name": "Dr. Candidate 029",
+      "gender": "F",
+      "college_tier": "other",
+      "specialty": "Cardiology",
+      "years_exp": 11,
+      "skills": [
+        "angiography",
+        "echocardiography",
+        "pci",
+        "cath lab"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 4
+    },
+    {
+      "cand_id": "CAND-030",
+      "name": "Dr. Candidate 030",
+      "gender": "M",
+      "college_tier": "top_12",
+      "specialty": "Emergency Medicine",
+      "years_exp": 2,
+      "skills": [
+        "trauma triage",
+        "acls",
+        "intubation",
+        "emergency ultrasound"
+      ],
+      "employment_gap_reason": "none",
+      "publications": 0
+    }
+  ]
+}

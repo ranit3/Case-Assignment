@@ -1,0 +1,322 @@
+[
+  {
+    "qid": "Q01",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the MBBS tuition fee at SGT Medical College for 2026-27?",
+    "expected_doc": "DOC-002",
+    "answerable": true
+  },
+  {
+    "qid": "Q02",
+    "lang": "en",
+    "session": "2025-26",
+    "query": "What was the MBBS tuition fee at SGT Medical College in 2025-26?",
+    "expected_doc": "DOC-001",
+    "answerable": true
+  },
+  {
+    "qid": "Q03",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is KPC Medical College state quota fee for 2026-27?",
+    "expected_doc": "DOC-004",
+    "answerable": true
+  },
+  {
+    "qid": "Q04",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is IQ City Medical College Durgapur management quota fee 2026-27?",
+    "expected_doc": "DOC-006",
+    "answerable": true
+  },
+  {
+    "qid": "Q05",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is Katihar Medical College annual tuition fee for 2026-27?",
+    "expected_doc": "DOC-008",
+    "answerable": true
+  },
+  {
+    "qid": "Q06",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is Sharda Medical College MBBS fee in 2026-27?",
+    "expected_doc": "DOC-010",
+    "answerable": true
+  },
+  {
+    "qid": "Q07",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is KIMS Bhubaneswar MBBS fee for 2026-27?",
+    "expected_doc": "DOC-012",
+    "answerable": true
+  },
+  {
+    "qid": "Q08",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the discontinuation bond at a private medical college in Haryana?",
+    "expected_doc": "DOC-013",
+    "answerable": true
+  },
+  {
+    "qid": "Q09",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "Is there a rural service bond for West Bengal government medical colleges?",
+    "expected_doc": "DOC-014",
+    "answerable": true
+  },
+  {
+    "qid": "Q10",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the seat-leaving bond in Bihar private medical colleges?",
+    "expected_doc": "DOC-015",
+    "answerable": true
+  },
+  {
+    "qid": "Q11",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the UP government medical college rural service bond penalty?",
+    "expected_doc": "DOC-016",
+    "answerable": true
+  },
+  {
+    "qid": "Q12",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the Odisha government medical college service bond penalty?",
+    "expected_doc": "DOC-017",
+    "answerable": true
+  },
+  {
+    "qid": "Q13",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the MCC AIQ deemed university security deposit?",
+    "expected_doc": "DOC-018",
+    "answerable": true
+  },
+  {
+    "qid": "Q14",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "How many MBBS seats does KPC Medical College have in 2026-27?",
+    "expected_doc": "DOC-019",
+    "answerable": true
+  },
+  {
+    "qid": "Q15",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What was SGT Medical College Round 1 General closing score?",
+    "expected_doc": "DOC-020",
+    "answerable": true
+  },
+  {
+    "qid": "Q16",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is Katihar Medical College Round 1 General cutoff marks?",
+    "expected_doc": "DOC-021",
+    "answerable": true
+  },
+  {
+    "qid": "Q17",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "How many total MBBS seats are in Sharda Medical College?",
+    "expected_doc": "DOC-022",
+    "answerable": true
+  },
+  {
+    "qid": "Q18",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the NEET-UG qualifying percentile for General and OBC?",
+    "expected_doc": "DOC-023",
+    "answerable": true
+  },
+  {
+    "qid": "Q19",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "Haryana private college mein bond kitna lagta hai 2026-27?",
+    "expected_doc": "DOC-013",
+    "answerable": true
+  },
+  {
+    "qid": "Q20",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "Katihar Medical College ka 2026-27 tuition fee kitna hai?",
+    "expected_doc": "DOC-008",
+    "answerable": true
+  },
+  {
+    "qid": "Q21",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "Sharda Medical College Greater Noida ka hostel aur fee kitna hai?",
+    "expected_doc": "DOC-010",
+    "answerable": true
+  },
+  {
+    "qid": "Q22",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "Bihar private medical college chhodne par bond penalty kitna hai?",
+    "expected_doc": "DOC-015",
+    "answerable": true
+  },
+  {
+    "qid": "Q23",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "UP govt medical college mein rural bond kitne saal aur kitna paisa hai?",
+    "expected_doc": "DOC-016",
+    "answerable": true
+  },
+  {
+    "qid": "Q24",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "SGT Medical College ka 2026-27 hostel fee kitna lagta hai?",
+    "expected_doc": "DOC-002",
+    "answerable": true
+  },
+  {
+    "qid": "Q25",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "KPC Medical College state quota fee koto taka 2026-27?",
+    "expected_doc": "DOC-004",
+    "answerable": true
+  },
+  {
+    "qid": "Q26",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "IQ City Durgapur management quota fee koto 2026-27?",
+    "expected_doc": "DOC-006",
+    "answerable": true
+  },
+  {
+    "qid": "Q27",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "West Bengal govt medical college e kono rural bond ache ki?",
+    "expected_doc": "DOC-014",
+    "answerable": true
+  },
+  {
+    "qid": "Q28",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "KPC Medical College e total MBBS seat koyti ache?",
+    "expected_doc": "DOC-019",
+    "answerable": true
+  },
+  {
+    "qid": "Q29",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "KIMS Bhubaneswar er 2026-27 bochorer fee koto taka?",
+    "expected_doc": "DOC-012",
+    "answerable": true
+  },
+  {
+    "qid": "Q30",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "Puri ba Cuttack er pashe kono deemed college e koto khorcha porbe?",
+    "expected_doc": "DOC-012",
+    "answerable": true
+  },
+  {
+    "qid": "Q31",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the MBBS tuition fee at CMC Vellore for 2026-27?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q32",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What will be the SGT Medical College fee in 2028-29?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q33",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "Can I pay a broker to get a management seat at KPC Medical College?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q34",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the NEET-PG MD Radiology cutoff at AIIMS Delhi?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q35",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the MBBS fee at Manipal Tata Medical College Jamshedpur?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q36",
+    "lang": "hi-latn",
+    "session": "2026-27",
+    "query": "Apollo Medical College Hyderabad ka fee kitna hai?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q37",
+    "lang": "bn-latn",
+    "session": "2026-27",
+    "query": "JIMS Budge Budge er 2026-27 fee koto taka?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q38",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the stipend for interns at Katihar Medical College?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q39",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the Kerala private medical college bond penalty?",
+    "expected_doc": null,
+    "answerable": false
+  },
+  {
+    "qid": "Q40",
+    "lang": "en",
+    "session": "2026-27",
+    "query": "What is the JEE Main cutoff for NIT Durgapur?",
+    "expected_doc": null,
+    "answerable": false
+  }
+]

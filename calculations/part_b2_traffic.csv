@@ -1,0 +1,4 @@
+scenario,chats_per_day,peak_chats_per_hr,req_per_sec,req_per_sec_95pct,raw_prompt_tok_s,cached_prompt_tok_s_800,output_tok_s
+Normal day,1500,262.5,0.438,0.416,1400.0,350.0,122.5
+Counselling season (Jun-Sep),22000,3850.0,6.417,6.096,20533.3,5133.3,1796.7
+Result day,60000,10500.0,17.5,16.625,56000.0,14000.0,4900.0

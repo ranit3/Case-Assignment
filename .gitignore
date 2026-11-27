@@ -1,0 +1,13 @@
+# Exclude PDFs, LaTeX sources, and confidential letter
+*.pdf
+*.tex
+letter.txt
+build_design_note_pdf.py
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
