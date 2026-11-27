@@ -1,34 +1,28 @@
-# CGPRR Private LLM Platform — Part E Prototype
+# Part E Prototype — Quick Guide
 
-A lightweight, CPU-only Python prototype for **NEET.info Counsellor Assist** (grounded hybrid RAG with strict numeric guard) and **Hirrx Match** (resume-job ranking with fairness and maternity-gap protection). Zero paid APIs; runs offline.
+Offline Python prototype for **NEET.info Counsellor Assist** and **Hirrx Match**. Runs on a normal laptop CPU in under 1 second.
 
-## Quickstart (One Command)
+## Steps to Run
 
 ```bash
 pip install numpy
 python prototype/run_all.py
 ```
 
-This single command:
-1. Generates synthetic datasets in `prototype/data/` (`neet_docs.json` with 28 docs, `eval_questions.json` with 40 questions, `hirrx_data.json` with 30 resumes & 5 jobs).
-2. Runs unit tests (`prototype/tests/test_numeric_guard.py`).
-3. Runs sample Grounded Q&A queries (Hinglish + unanswerable refusal).
-4. Evaluates all 40 questions and prints Recall@5, MRR, Citation Precision, Numeric-Faithfulness Rate, Refusal Accuracy, and one unfixed failure analysis.
-5. Runs Hirrx Match on 30 doctor resumes x 5 jobs, printing top-5 ranked candidates, two-line explanations, and the gender/maternity-gap fairness report.
+## What Each File Does
 
-## What Is Real vs. What Is Stubbed
+* `rag_qa.py` — Searches college notices by keyword + character similarity, filters by session year (`2026-27`), understands Hinglish/Banglish words (`koto`, `kitna`), and blocks any number not found in the cited notice.
+* `eval_qa.py` — Tests 40 questions (English, Hinglish/Banglish, and unanswerable) and prints accuracy scores plus 1 honest failure case (`Q30`).
+* `hirrx_match.py` — Ranks 30 doctor resumes against 5 jobs with 2-line reasons and proves maternity leave does not lower scores.
+* `tests/test_numeric_guard.py` — 4 unit tests for the number checker and year filter.
 
-* **Real:**
-  * Okapi BM25 retriever, Reciprocal Rank Fusion (RRF), entity-match re-ranker, and hard `session` metadata filtering (`2025-26` vs `2026-27`).
-  * Romanized Hindi/Bengali synonym normalizer (`koto`, `kitna`, `taka`, `bochorer`, etc.).
-  * Regex-based **Numeric Guard** (`verify_numeric_faithfulness`) that blocks any number not present in the cited source chunk (including Indian comma normalization).
-  * Deterministic, bias-free Hirrx scoring function, 4/5ths-rule fairness audit, and maternity-gap invariance check.
-* **Stubbed:**
-  * **Dense embeddings:** Uses deterministic character 3–5-gram hashed vectors (`numpy`) instead of a 560M `bge-m3` model so it runs in <1s on any laptop CPU without downloading weights.
-  * **LLM generator:** Uses a deterministic grounded extractive template (`[DOC-ID] <source text>`) instead of a 14B/32B open-weight LLM.
+## What Is Real vs. Simplified
+
+* **Real:** Keyword search (BM25), year filter, Hinglish/Banglish word map, strict number checker, and bias-free resume scoring.
+* **Simplified (for laptop CPU):** Uses lightweight character-pattern vectors instead of a large embedding model, and uses exact text extraction instead of a full LLM.
 
 ## With Two More Weeks
 
-1. Replace the hashed n-gram vectors with `BAAI/bge-m3` + `bge-reranker-large` via `vLLM` / `sentence-transformers` on the RTX 6000.
-2. Add an Indic-to-English transliteration/query-rewriter (`IndicXlit` or Model S 8B) to resolve geographic proxy queries like Q30.
-3. Build a PyMuPDF + PaddleOCR table-extraction pipeline for scanned state fee gazettes and wire the DPDP erasure tombstone job into Qdrant/Milvus.
+1. Plug in `bge-m3` embeddings + `Model M (14B)` on the office RTX 6000 GPU.
+2. Add a city-to-college map (Knowledge Graph) so location queries like *"near Puri or Cuttack"* work.
+3. Connect scanned PDF reading (OCR) for real state fee notices.

@@ -1,26 +1,27 @@
-# CGPRR Private LLM Platform — Case Assignment Prototype & Calculations
+# CGPRR AI Case Assignment — Prototype & Calculations
 
-This repository contains the working Python prototype (**Part E**) and systems/TCO calculation scripts (**Parts B & F**) for the CGPRR AI Developer case assignment.
+A simple, offline Python prototype and cost/capacity calculator for **NEET.info** (college fee & bond Q&A) and **Hirrx** (fair doctor-to-job matching). Runs on any laptop CPU with no paid APIs.
 
-## Quickstart (One Command)
+## How to Run (One Command)
 
 ```bash
 pip install numpy
 python prototype/run_all.py
 ```
 
-This runs:
-1. Unit tests for the numeric guard and session-year filter (`prototype/tests/test_numeric_guard.py`)
-2. Grounded Q&A demo for NEET.info (`prototype/rag_qa.py`)
-3. 40-question evaluation table (`prototype/eval_qa.py`)
-4. Hirrx Match resume-job ranking & fairness audit (`prototype/hirrx_match.py`)
+This single command automatically:
+1. Creates the sample test data (28 college notices, 40 test questions, 30 doctor resumes, 5 jobs).
+2. Runs 4 safety tests (making sure wrong numbers and old 2025-26 fees are blocked).
+3. Answers sample Hinglish and unanswerable questions with citations.
+4. Scores all 40 test questions and prints a summary table.
+5. Ranks doctor resumes for a job and checks that women and maternity-leave gaps are treated fairly.
 
-See [prototype/README.md](prototype/README.md) for architecture details, what is real vs. stubbed, and next steps.
-
-## Systems & TCO Calculations
+## Cost & Hardware Math
 
 ```bash
 python calculations/compute_case_math.py
 ```
 
-Outputs CSV appendices in `calculations/` (`part_b1_kv_cache.csv`, `part_b2_traffic.csv`, `part_f1_tco_3yr.csv`).
+Calculates GPU memory, peak-hour traffic, overnight batch time, and 3-year INR costs (saved in `calculations/`).
+
+See [prototype/README.md](prototype/README.md) for what is real vs. simplified in the prototype.
