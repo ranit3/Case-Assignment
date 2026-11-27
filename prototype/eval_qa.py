@@ -1,8 +1,4 @@
-"""
-Part E2: Evaluation script for 40 test questions (English, Hinglish, Banglish, Unanswerable).
-Prints Recall@5, MRR, Citation Precision, Numeric-Faithfulness Rate, and Refusal Accuracy in one table,
-plus one unfixed failure case with root-cause explanation.
-"""
+"""40-question evaluation script for the grounded Q&A pipeline."""
 
 from __future__ import annotations
 

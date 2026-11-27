@@ -1,7 +1,4 @@
-"""
-Part E1: Grounded Q&A with Hybrid Retrieval (Okapi BM25 + Dense Char-Ngram Embeddings + RRF),
-Session-Year Filtering, Refusal Logic, and Strict Numeric Guard.
-"""
+"""Grounded Q&A with hybrid BM25 + dense retrieval, session filtering, and numeric guard."""
 
 from __future__ import annotations
 

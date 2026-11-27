@@ -1,7 +1,4 @@
-"""
-Synthetic dataset generator for Part E (NEET.info Grounded Q&A, 40-question Eval, Hirrx Match).
-Creates deterministic, realistic Indian medical-admissions and healthcare-hiring test data.
-"""
+"""Synthetic dataset generator for NEET.info Q&A, evaluation, and Hirrx Match."""
 
 from __future__ import annotations
 

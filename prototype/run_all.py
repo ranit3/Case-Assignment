@@ -1,7 +1,4 @@
-"""
-Single-command entry point for Part E prototype (E1, E2, E3, E4).
-Run: python prototype/run_all.py
-"""
+"""Single-command runner for tests, Q&A evaluation, and Hirrx matcher."""
 
 from __future__ import annotations
 

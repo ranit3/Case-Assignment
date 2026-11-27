@@ -1,7 +1,4 @@
-"""
-Systems arithmetic and 3-year TCO calculator for the CGPRR Private LLM Platform case.
-Generates exact, reproducible numbers for Parts B and F and exports CSV appendices.
-"""
+"""Systems capacity and 3-year TCO calculator."""
 
 from __future__ import annotations
 
@@ -21,9 +18,7 @@ def main() -> None:
     out_dir = Path(__file__).resolve().parent
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    # =========================================================================
     # PART B1: KV-CACHE & CONCURRENCY ON 48 GB VRAM
-    # =========================================================================
     vram_total_gb = 48.0
     runtime_overhead_gb = 0.10 * vram_total_gb  # 4.8 GB
     seq_len = 3500
@@ -65,9 +60,7 @@ def main() -> None:
                     f"max_conc={max_conc_dec} (dec) / {max_conc_gib} (GiB)"
                 )
 
-    # =========================================================================
     # PART B2: TRAFFIC & WORST-HOUR THROUGHPUT
-    # =========================================================================
     prompt_tok = 3200
     output_tok = 280
     turns_per_chat = 6
@@ -105,9 +98,7 @@ def main() -> None:
             f"prompt={prompt_tps:,.0f} tok/s | output={output_tps:,.0f} tok/s"
         )
 
-    # =========================================================================
     # PART B3: HIRRX MATCH OVERNIGHT BACKLOG (2,40,000 RESUMES, 3,500 JOBS)
-    # =========================================================================
     backlog_resumes = 240_000
     scanned_frac = 0.30
     scanned_resumes = int(backlog_resumes * scanned_frac)  # 72,000
@@ -134,9 +125,7 @@ def main() -> None:
         f"  Total backlog GPU time: {total_backlog_gpu_hr:.2f} GPU-hr (fits in 8-hr overnight window)"
     )
 
-    # =========================================================================
     # PART F1: 3-YEAR TCO IN INR (ON-PREM 1 GPU vs 2 GPU vs CLOUD)
-    # =========================================================================
     # Annual NEET.info volume:
     # - 122 days Counselling season @ 22,000 chats/day = 2,684,000 chats
     # - 2 Result days @ 60,000 chats/day = 120,000 chats

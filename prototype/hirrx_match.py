@@ -1,6 +1,4 @@
-"""
-Part E3: Hirrx Match Resume-Job Matcher with Fairness Audit & Maternity-Gap Protection.
-"""
+"""Resume-job matcher with fairness audit and maternity-gap protection."""
 
 from __future__ import annotations
 
